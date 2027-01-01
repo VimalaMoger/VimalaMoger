@@ -41,8 +41,8 @@ Outside of coding and open-source contributions, I read and explore new creative
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=2px+Code&pause=2000&duration=5000&color=D0C27E&center=true&width=1000&lines=Languages;+Front-End+development;+Back-End+development;+Databases;+UI+Testing;+API+Testing;+Python+Automation;+HTTP+Requests;+Test+Frameworks;+Automation+and+DevOps;+Backend+as+a+service;+Angular+unit+testing;+Jira+REST+API+test;+Unit+Testing;+Integration+Testing;+Build+Tools;)](https://git.io/typing-svg)
 
 <div align="left">  
- <h1>:sparkles: Tech Stack:</h1>
-  <h4>:star: Java, Spring boot, REST API, H2, MySQL</h4>
+ <h1>🛠️ Tech Stack & Projects</h1>
+  <h4>☕ Backend & Core Java</h4>
    <details>
     <summary>Click to expand</summary>
     <h6>🟥 Spring Boot: Java web development and RESTful APIs</h6>
@@ -81,8 +81,8 @@ Outside of coding and open-source contributions, I read and explore new creative
        </li>
      </ul>
    </details>
-  
-   <h4>:star: Testing Frameworks: </h4> 
+   <br>
+   <h4>🧪 Java QA, API & End-to-End Test Automation</h4> 
     <details>
       <summary>Click to expand</summary>  
        <h6>🟥 Unit, Integration, Acceptance Testing</h6>
@@ -125,13 +125,25 @@ Outside of coding and open-source contributions, I read and explore new creative
          <li><a href="https://github.com/VimalaMoger/restAssured" target="_blank">rest assured</a></li>
        </ul>
     </details>
+    <details>
+      <summary>Click to expand</summary>
+      <h6>:star: Testing Frameworks: TypeScript in Playwright ⚡⚡</h6>
+        <h6>🟢 UI Automation </h6>
+        <h6>🟪 Playwright with GitHub Actions and Allure reports</h6>
+        <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
+        <ul>
+          <li>
+            <a href="https://github.com/VimalaMoger/playwright-typescript" target="_blank">playwright-typescript</a>
+          </li>
+       </ul>
+   </details>
   
   <br>  
- <h4>:star: Python</h4>
-   <h6>⬜ Python programming concepts</h6>
- <h4>:star: Python Automation: Python Libraries, Pytest, Playwright ⚡⚡</h4>
+ <h4>🐍 Python Automation & Scripting</h4>
    <details>
-     <summary>Click to expand</summary>    
+     <summary>Click to expand</summary>  
+      <h6>⬜ Python programming concepts</h6>
+      <h6>:star: Python Libraries, Pytest, Playwright ⚡⚡</h6>
       <h6>🟦 Unittest, Doctest</h6>
       <h6>🟫 UI Automation</h6>
       <h6>Pytest BDD, fixture reusability and HTML reports, Page Object Models, Log activities</h6>
@@ -144,7 +156,7 @@ Outside of coding and open-source contributions, I read and explore new creative
    </details>  
   
   <br>  
- <h4>:star: jQuery, JavaScript, React</h4>
+ <h4>🎨 Frontend — Angular, React, TypeScript & JavaScript</h4>
   <details>
      <summary>Click to expand</summary>
       <h6>🔥 Repo: </h6>
@@ -168,10 +180,8 @@ Outside of coding and open-source contributions, I read and explore new creative
           <a href="https://sage-mousse-a7b3f7.netlify.app/" target="_blank">Visit E-com Store app</a>
         </li>
      </ul>
-  </details>
-  
+  </details>  
   <br>          
- <h4>:star: Angular: TypeScript, CSS, HTML, RxJS</h4>
   <details>
      <summary>Click to expand</summary>
        <h6>🟩 Single Page application with angular routing</h6>
@@ -190,9 +200,10 @@ Outside of coding and open-source contributions, I read and explore new creative
            </li> 
          </ul>
    </details>
- <h4>:star: API component Test: Jasmine, built-in utilities ⚡⚡</h4>
-    <details>
+   <br>
+   <details>
      <summary>Click to expand</summary>
+       <h6>🟪 API component Test: Jasmine, built-in utilities ⚡⚡</h6>
        <h6>🟦 Jasmine BDD, Template-Driven forms</h6>
        <h6>🟢 Angular built-in utilities like TestBed, ComponentFixture, HTTP, Mocking Services</h6>
        <h6>🟪 Model-driven/Reactive forms: RxJS(Observable), HTTP requests, Angular Operators</h6>
@@ -206,25 +217,9 @@ Outside of coding and open-source contributions, I read and explore new creative
            </li>  
          </ul>
     </details> 
-
-  <br>    
- <h4>:star: TypeScript</h4>
-   <h4>:star: Testing Frameworks: TypeScript in Playwright ⚡⚡</h4>
+    <br>  
    <details>
     <summary>Click to expand</summary>
-      <h6>🟢 UI Automation </h6>
-     <h6>🟪 Playwright with GitHub Actions and Allure reports</h6>
-      <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
-        <ul>
-          <li>
-            <a href="https://github.com/VimalaMoger/playwright-typescript" target="_blank">playwright-typescript</a>
-          </li>
-       </ul>
-   </details>
-
-  <br>  
- <h4>:star: HTML, CSS, JavaScript</h4>
-  <details>
     <h6>🚀 Repo: foodarApp</h6>
     <ul>
       <li>
@@ -238,7 +233,7 @@ Outside of coding and open-source contributions, I read and explore new creative
   </details>
   
   <br>  
- <h4>⋆.˚🦋༘⋆ Full Tech Stack:</h4>
+ <h4>🚀 Full-Stack Applications (MEAN & Java/Spring Boot)</h4>
   <details>
   <summary>Click to expand</summary>
      <h6>:star: Spring boot, React, Vite, Axios</h6>
@@ -268,29 +263,52 @@ Outside of coding and open-source contributions, I read and explore new creative
   </details>
   
   <br>  
- <h4>:sparkles: Databases: </h4>
-  <details>
-  <summary>Click to expand</summary>
-   <h6>🟪 MySQL | PL/SQL | MongoDB</h6>
-   <h6>🟧 SQLite</h6>
-  </details>
-  
-  <br>
- <h4>❇️ Build Tools:</h4>
+ <h4>🗄️ Databases, Build Tools & Cloud Infrastructure</h4>
  <details>
-   <summary>Click to expand</summary>
-   <h6>🟪 JUnit, Integration, and End-to-end tests with Maven; React with Vite</h6>
- </details>
-
-  <br>  
- <h4>:sparkles: DevOps/CI/CD/Cloud: ⋆.˚🦋༘⋆</h4>
-  <details>
-  <summary>Click to expand</summary>
-   <h6>:star: Docker: Execution of test automation script; Docker image build & push to Docker Hub & deployment on Render</h6>
-    <h6>:star: Jenkins/GitHub Actions: Docker build integration with CI/CD</h6>
-    <h6>📦 AWS cloud - build and deployment</h6>
-  </details>
-
+  <summary><b>🗄️ Databases (NoSQL & Relational)</b></summary>
+  <br>
+   
+  ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+  ![PL/SQL](https://img.shields.io/badge/-PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+  ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+  ![H2](https://img.shields.io/badge/-H2_Database-004088?style=for-the-badge&logo=databricks&logoColor=white)
+  
+  * **MongoDB & Mongoose:** Document-based NoSQL schema modeling, CRUD operations, and cloud cluster hosting (MongoDB Atlas) for MEAN stack applications.
+  * **MySQL & PL/SQL:** Relational database design, complex SQL queries, joins, and backend persistence for Java and Spring Boot applications.
+  * **SQLite & H2:** Lightweight and in-memory relational databases used for rapid prototyping, integration testing, and Python automation scripts.
+</details>
+<details>
+  <summary><b>🛠️ Build Tools & Package Managers</b></summary>
+  <br>
+  
+  ![Maven](https://shields.io/badge/-Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+  ![npm](https://shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+  ![Vite](https://shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+  ![pip](https://shields.io/badge/-pip-3776AB?style=for-the-badge&logo=pypi&logoColor=white)
+  
+  * **Apache Maven:** Dependency management, project lifecycle builds, and automated JUnit/TestNG/REST Assured test execution for Java & Spring Boot projects.
+  * **npm & Angular CLI:** Package management, production bundling (`ng build`), and Node.js 24 / TypeScript script execution across MEAN, Angular, and Playwright projects.
+  * **Vite:** Fast frontend bundling and local development server configuration for React applications.
+  * **pip & Virtual Environments:** Python package management and isolated environment setup for Pytest, Playwright, and scripting workflows.
+</details>
+  
+<details>
+  <summary><b>☁️ DevOps, CI/CD & Cloud Deployment</b></summary>
+  <br>
+  
+  ![Docker](https://shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+  ![GitHub Actions](https://shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+  ![Jenkins](https://shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+  ![AWS](https://shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+  ![Vercel](https://shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+  ![Netlify](https://shields.io/badge/-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+  ![Render](https://shields.io/badge/-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+  
+  * **Docker & Selenium Grid:** Containerizing applications, building Docker images, and running parallel cross-browser automated test suites inside Docker containers.
+  * **GitHub Actions & Jenkins:** Configuring continuous integration (CI) pipelines to automatically build code and trigger unit, API, and E2E test runs on every push.
+  * **Cloud & Full-Stack Hosting:** Deploying Angular frontends on **Netlify**, Node.js/Express backends on **Vercel**, cloud databases on **MongoDB Atlas**, and cloud infrastructure on **AWS**.
+</details>
 <br>
 
 ## Badges:
