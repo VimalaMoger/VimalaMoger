@@ -16,9 +16,9 @@
 
 👤 About me!
 
-I’m a coder, tester and learner. I enjoy learning new technologies and exploring new ways to solve problems, working on side projects, and joining webinars to discover new tools and ideas.
+I am building skills in test automation and am passionate about building full-stack web apps, working on side projects in **Java, Python, and JS/TS** using frameworks like **Spring Boot, React, Angular, Playwright, Selenium, REST Assured, and Pytest**.
 
-I contribute to open-source projects and learning from the amazing people and communities around them. Outside of tech, I like pushing myself to try new things and develop skills in different areas. I’m a fan of reading, getting creative, and making fun little projects in my free time.
+Outside of coding and open-source contributions, I read and explore new creative hobbies.
 
 
 
