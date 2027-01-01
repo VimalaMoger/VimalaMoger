@@ -41,7 +41,7 @@ I contribute to open-source projects and learning from the amazing people and co
     <summary>Click to expand</summary>
     <h6>🟥 Spring Boot: Java web development and RESTful APIs</h6>
     <h6>🟧 Spring Security: Authentication and Authorization</h6>
-    <h6>🟨 Logack or SLF4J: For logging</h6>
+    <h6>🟨 Logback or SLF4J: For logging</h6>
     <h6>🟩 H2 Database: In-memory for testing</h6>
     <br>
     <h6>꧁𓊈𒆜𝓟𝓻𝓸𒆜𓊉꧂ <b>Repos:</b> </h6>
@@ -126,7 +126,7 @@ I contribute to open-source projects and learning from the amazing people and co
  <h4>:star: Python Automation: Python Libraries, Pytest, Playwright ⚡⚡</h4>
    <details>
      <summary>Click to expand</summary>    
-      <h6>🟦 Unittest, Docktest</h6>
+      <h6>🟦 Unittest, Doctest</h6>
       <h6>🟫 UI Automation</h6>
       <h6>Pytest BDD, fixture reusability and HTML reports, Page Object Models, Log activities</h6>
       <br>
@@ -188,7 +188,7 @@ I contribute to open-source projects and learning from the amazing people and co
     <details>
      <summary>Click to expand</summary>
        <h6>🟦 Jasmine BDD, Template-Driven forms</h6>
-       <h6>🟢 Angular built-in utilites like TestBed, ComponentFixture, HTTP, Mocking Services</h6>
+       <h6>🟢 Angular built-in utilities like TestBed, ComponentFixture, HTTP, Mocking Services</h6>
        <h6>🟪 Model-driven/Reactive forms: RxJS(Observable), HTTP requests, Angular Operators</h6>
        <h6>:star: Repos: ↩️ </h6>
          <ul>
@@ -219,7 +219,7 @@ I contribute to open-source projects and learning from the amazing people and co
   <br>  
  <h4>:star: HTML, CSS, JavaScript</h4>
   <details>
-    <h6>🚀 Repo: fooderApp</h6>
+    <h6>🚀 Repo: foodarApp</h6>
     <ul>
       <li>
             <a href="https://github.com/VimalaMoger/fooder-app" target="_blank">Foodar App</a>
@@ -289,7 +289,7 @@ I contribute to open-source projects and learning from the amazing people and co
 
 ## Badges:
 <img width="150" height="150" alt="AI in Healthcare Improving Care and Efficiency" src="https://github.com/user-attachments/assets/4a45e493-ca9c-490e-9658-c28a54e8d860" />
-<img width="150" height="150" alt="Academy Accredition - Gen AI Fundamentals" src="https://github.com/user-attachments/assets/ae0bab1e-0989-45b4-996b-89bcf6099a1b" />
+<img width="150" height="150" alt="Academy Accreditation - Gen AI Fundamentals" src="https://github.com/user-attachments/assets/ae0bab1e-0989-45b4-996b-89bcf6099a1b" />
 
 <br><br>
 
