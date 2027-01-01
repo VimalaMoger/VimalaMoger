@@ -297,9 +297,7 @@ Outside of coding and open-source contributions, I read and explore new creative
 <img width="150" height="150" alt="AI in Healthcare Improving Care and Efficiency" src="https://github.com/user-attachments/assets/4a45e493-ca9c-490e-9658-c28a54e8d860" />
 <img width="150" height="150" alt="Academy Accreditation - Gen AI Fundamentals" src="https://github.com/user-attachments/assets/ae0bab1e-0989-45b4-996b-89bcf6099a1b" />
 
-<br><br>
-
-[![My LinkedIn profile page](https://img.shields.io/badge/-My%20LinkedIn%20Page-green?style=flat)](https://www.linkedin.com/in/vimala-moger-73b291302)
+<br>
 
 ## Feeding...
 ![snake gif](https://github.com/VimalaMoger/VimalaMoger/blob/output/github-contribution-grid-snake.svg)
