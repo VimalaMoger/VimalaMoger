@@ -57,9 +57,9 @@
           }
         }
       </style>
-
-      <div class="container">
-        <h1>Hi there, Vimala!<div class="hi">👋</div></h1>
+      
+      <div class="container">        
+          <p>Build. Test. Automate. Deploy</p>
       </div>
     </div>
   </foreignObject>
