@@ -87,14 +87,16 @@ Outside of coding and open-source contributions, I read and explore new creative
    <br>
    <h4>🧪 Java QA, API & End-to-End Test Automation</h4> 
     <details>
+      <summary>Unit & Backend Integration Testing (Java / Spring)</summary>
+      <h6> - Testing Levels & Methodologies: Unit, Integration, Acceptance Testing; Test-Driven Development (TDD)</h6>
+      <h6> - Frameworks & Mocking: JUnit, Mockito</h6>
+      <h6> - Spring Boot Testing: @SpringBootTest, @DataJpaTest, MockMvc (for internal endpoint request/response validation)</h6>
+      <h6> - Integration with Maven; Mockito with JUnit, H2 Database Test</h6>
+    </details>
+    <details>
       <summary>UI Automation - Java</summary>  
-       <h6>🟥 Unit, Integration, Acceptance Testing</h6>
-       <h6>🟫 JUnit, Mockito, MockMvc</h6>
-       <h6>🟦 @DataJpaTest, @SpringBootTest annotations</h6> 
-       <h6>⬜ JUnit - TDD; Integration with Maven; Mockito with JUnit, H2 Database Test</h6>
-       <h6>⬜ MockMvc: Endpoints Request, Response validation</h6>
-       <h6>⬛ Selenium, REST Assured, Serenity(Selenium/Cucumber), TestNG, Cucumber BDD</h6>
-       <h6>🟫 Annotations, test cases grouping, prioritizing, parallel execution, and reports</h6>
+       <h6>⬛ Selenium, REST Assured, Serenity(Selenium/Cucumber); Test Runners & BDD:TestNG, Cucumber BDD</h6>
+       <h6>⬜ Execution Management: TestNG/JUnit annotations, test case grouping, prioritizing, parallel execution, and</h6>
        <h6>🟪 Integration of Selenium and TestNG: Running test code in Docker Container; Integration with CI/CD: GitHub Actions, Jenkins</h6>
        <h6>🟦 Parallel & End-to-end test; Selenium Grid for cross-browser testing</h6>
        <h6>⬜ Dockerfile & Docker Compose to build, test and deploy</h6>
@@ -128,8 +130,7 @@ Outside of coding and open-source contributions, I read and explore new creative
        </ul>
    </details>
    <details>
-     <summary>UI Automation - TypeScript</summary>
-       <h6>:star: Testing Frameworks: TypeScript in Playwright ⚡⚡</h6>
+     <summary>UI Automation - TypeScript in Playwright⚡⚡</summary>
        <h6>🟪 Playwright with GitHub Actions and Allure reports</h6>
        <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
        <ul>
@@ -158,12 +159,11 @@ Outside of coding and open-source contributions, I read and explore new creative
   <br>  
  <h4>🐍 Python Automation & Core Programming</h4>
    <details>
-     <summary>Python Automation</summary>  
-      <h6>⬜ Python programming concepts</h6>
+     <summary>Python Automation</summary>
       <h6>:star: Python Libraries, Pytest, Playwright ⚡⚡</h6>
       <h6>🟦 Unittest, Doctest</h6>
       <h6>🟫 UI Automation</h6>
-      <h6>Pytest BDD, fixture reusability and HTML reports, Page Object Models, Log activities</h6>
+      <h6>Pytest BDD, fixture reusability and HTML reports, Page Object Model, Log activities</h6>
       <br>
       <h6>°❀⋆.ೃ࿔*:･ Repos: ↩️</h6>
       <ul>
@@ -173,9 +173,9 @@ Outside of coding and open-source contributions, I read and explore new creative
    </details> 
    <details>
      <summary>Core Python, OOP & Graphics: Functions, Classes, Turtle</summary>  
-        <h6>⬜ **Control Flow & Logic:** Built modular scripts applying conditional branching, nested loops, and clean function decomposition</h6>
-         <h6>🟦 **Object-Oriented Programming (OOP):** Designed reusable classes, constructors, and encapsulated methods for structured problem-solving</h6>
-         <h6>🟫  **Interactive Graphics (`turtle`):** Created visual animations, geometric patterns, and event-driven mini-games using `turtle` module</h6>
+        <h6>⬜ Built modular scripts applying conditional branching, nested loops, and clean function decomposition</h6>
+         <h6>🟦 Designed reusable classes, constructors, and encapsulated methods for structured problem-solving</h6>
+         <h6>🟫 Created visual animations, and event-driven mini-games using turtle module</h6>
          <h6>°❀⋆.ೃ࿔*:･ Repos: ↩️</h6>
          <ul>
            <li><a href="https://github.com/VimalaMoger/game-hangman-python" target="_blank">game-hangman-python</a></li>
