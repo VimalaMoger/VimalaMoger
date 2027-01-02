@@ -160,11 +160,12 @@ Outside of coding and open-source contributions, I read and explore new creative
  <h4>🐍 Python Automation & Core Programming</h4>
    <details>
      <summary>Python Automation</summary>
-      <h6>:star: Python Libraries, Pytest, Playwright ⚡⚡</h6>
+      <h6>🟫 Python Libraries</h6>
       <h6>🟦 Unittest, Doctest</h6>
-      <h6>🟫 UI Automation</h6>
+   </details>
+   <details>
+     <summary>UI Automation - Pytest, Playwright</summary>  
       <h6>Pytest BDD, fixture reusability and HTML reports, Page Object Model, Log activities</h6>
-      <br>
       <h6>°❀⋆.ೃ࿔*:･ Repos: ↩️</h6>
       <ul>
         <li><a href="https://github.com/VimalaMoger/playwright-pytest-ui" target="_blank">playwright-pytest-ui</a></li>
