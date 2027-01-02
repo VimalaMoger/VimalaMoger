@@ -80,7 +80,7 @@ Outside of coding and open-source contributions, I read and explore new creative
      <h6>🔥 Running app on browser: ↩️</h6>
      <ul>
        <li>
-         <a href="https://book-v9.onrender.com/" target="_blank">employee-Management-app link</a>
+         <a href="https://book-v9.onrender.com/" target="_blank">Live demo link</a>
        </li>
      </ul>
    </details>
