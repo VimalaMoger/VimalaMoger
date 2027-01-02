@@ -44,13 +44,13 @@ Outside of coding and open-source contributions, I read and explore new creative
  <h1>🛠️ Tech Stack & Projects</h1>
   <h4>☕ Backend & Core Java</h4>
    <details>
-    <summary>Click to expand</summary>
-    <h6>🟥 Spring Boot: Java web development and RESTful APIs</h6>
-    <h6>🟧 Spring Security: Authentication and Authorization</h6>
-    <h6>🟨 Logback or SLF4J: For logging</h6>
-    <h6>🟩 H2 Database: In-memory for testing</h6>
-    <br>
-    <h6>꧁𓊈𒆜𝓟𝓻𝓸𒆜𓊉꧂ <b>Repos:</b> </h6>
+    <summary>Spring Boot, Java & JPA / Hibernate</summary>
+    <h6>🟥 Designed and built backend services, CRUD endpoints</h6>
+    <h6>🟧 JDBC/MySQL following a layered MVC architecture with user authentication and role-based authorization</h6>
+    <h6>🟢 Built entity mappings, custom repository queries, and relational database schemas using Spring Data JPA and Hibernate</h6>
+    <h6>⬜ <b>Application Logging & Observability:</b> Configured structured logging, log levels, and debugging workflows using <b>SLF4J</b> and <b>Logback</b></h6>
+    <h6>⬛ <b>Server-Side Templating:</b> Built dynamic HTML views, layouts, and form bindings with <b>Thymeleaf</b> & <b>JSP</b></h6>
+    <h6><b>Repos:</b> </h6>
     <ul>
          <li>
            <a href="https://github.com/VimalaMoger/bookmarking_application" target="_blank">bookmarkingApplication</a>
@@ -84,7 +84,7 @@ Outside of coding and open-source contributions, I read and explore new creative
    <br>
    <h4>🧪 Java QA, API & End-to-End Test Automation</h4> 
     <details>
-      <summary>Click to expand</summary>  
+      <summary>UI Automation - Java</summary>  
        <h6>🟥 Unit, Integration, Acceptance Testing</h6>
        <h6>🟫 JUnit, Mockito, MockMvc</h6>
        <h6>🟦 @DataJpaTest, @SpringBootTest annotations</h6> 
@@ -92,13 +92,10 @@ Outside of coding and open-source contributions, I read and explore new creative
        <h6>⬜ MockMvc: Endpoints Request, Response validation</h6>
        <h6>⬛ Selenium, REST Assured, Serenity(Selenium/Cucumber), TestNG, Cucumber BDD</h6>
        <h6>🟫 Annotations, test cases grouping, prioritizing, parallel execution, and reports</h6>
-       <br>
-       <h6>:star: UI Automation: </h6> 
-         <h6>🟪 Integration of Selenium and TestNG: Running test code in Docker Container; Integration with CI/CD: GitHub Actions, Jenkins</h6>
-         <h6>🟦 Parallel & End-to-end test; Selenium Grid for cross-browser testing</h6>
-         <h6>⬜ Dockerfile & Docker Compose to build, test and deploy</h6>
-         <h6>⬛ Serenity BDD (Selenium / Cucumber), Page Object Model, GitHub Actions, Serenity test report</h6>
-       <br>
+       <h6>🟪 Integration of Selenium and TestNG: Running test code in Docker Container; Integration with CI/CD: GitHub Actions, Jenkins</h6>
+       <h6>🟦 Parallel & End-to-end test; Selenium Grid for cross-browser testing</h6>
+       <h6>⬜ Dockerfile & Docker Compose to build, test and deploy</h6>
+       <h6>⬛ Serenity BDD (Selenium / Cucumber), Page Object Model, GitHub Actions, Serenity test report</h6>
        <h6> ˚｡⋆୨୧˚✎ Repos: </h6>
        <ul> 
         <li>
@@ -114,34 +111,51 @@ Outside of coding and open-source contributions, I read and explore new creative
           <a href="https://github.com/VimalaMoger/serenity-ui-test" target="_blank">serenity-ui-test</a>
         </li>
        </ul>
-       <br>
-       <h6>:star: REST API Automation: </h6>
+    </details>
+    <details>
+      <summary>REST API Automation - Java</summary>
        <h6>⬛ Integration of REST Assured with Cucumber bdd, and JUnit; Cucumber HTML reporting; GitHub Actions</h6>
        <h6>🟪 Postman</h6>
        <h6>⬜ Jira REST APIs test - Issue creation, update, read and delete; send File Attachment
        </h6> 
        <h6>HTTP Response validation</h6>
+       <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
        <ul>
          <li><a href="https://github.com/VimalaMoger/restAssured" target="_blank">rest assured</a></li>
        </ul>
-    </details>
-    <details>
-      <summary>Click to expand</summary>
-      <h6>:star: Testing Frameworks: TypeScript in Playwright ⚡⚡</h6>
-        <h6>🟢 UI Automation </h6>
-        <h6>🟪 Playwright with GitHub Actions and Allure reports</h6>
-        <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
-        <ul>
-          <li>
-            <a href="https://github.com/VimalaMoger/playwright-typescript" target="_blank">playwright-typescript</a>
-          </li>
+   </details>
+   <details>
+     <summary>UI Automation - TypeScript</summary>
+       <h6>:star: Testing Frameworks: TypeScript in Playwright ⚡⚡</h6>
+       <h6>🟪 Playwright with GitHub Actions and Allure reports</h6>
+       <h6>°❀⋆.ೃ࿔*:･ Repo: </h6>
+       <ul>
+         <li>
+           <a href="https://github.com/VimalaMoger/playwright-typescript" target="_blank">playwright-typescript</a>
+         </li>
        </ul>
    </details>
+   <details>
+     <summary>Frontend Unit Test— Angular, TypeScript</summary>
+       <h6>🟪 API component Test: Jasmine, built-in utilities ⚡⚡</h6>
+       <h6>🟦 Jasmine BDD, Template-Driven forms</h6>
+       <h6>🟢 Angular built-in utilities like TestBed, ComponentFixture, HTTP, Mocking Services</h6>
+       <h6>🟪 Model-driven/Reactive forms: RxJS(Observable), HTTP requests, Angular Operators</h6>
+       <h6>:star: Repos: ↩️ </h6>
+         <ul>
+           <li>
+             <a href="https://github.com/VimalaMoger/angular-forms-RxJS" target="_blank">angular-forms-RxJS</a>
+           </li>
+           <li>
+             <a href="https://github.com/VimalaMoger/unit_test_in_angular" target="_blank">unitTestingInAngular</a>
+           </li>  
+         </ul>
+    </details>
   
   <br>  
- <h4>🐍 Python Automation & Scripting</h4>
+ <h4>🐍 Python Automation & Core Programming</h4>
    <details>
-     <summary>Click to expand</summary>  
+     <summary>Python Automation</summary>  
       <h6>⬜ Python programming concepts</h6>
       <h6>:star: Python Libraries, Pytest, Playwright ⚡⚡</h6>
       <h6>🟦 Unittest, Doctest</h6>
@@ -153,12 +167,57 @@ Outside of coding and open-source contributions, I read and explore new creative
         <li><a href="https://github.com/VimalaMoger/playwright-pytest-ui" target="_blank">playwright-pytest-ui</a></li>
         <li><a href="https://github.com/VimalaMoger/automatePython" target="_blank">automatePython</a></li>
       </ul>
-   </details>  
-  
+   </details> 
+   <details>
+     <summary>Core Python, OOP & Graphics: Functions, Classes, Turtle</summary>  
+        <h6>⬜ **Control Flow & Logic:** Built modular scripts applying conditional branching, nested loops, and clean function decomposition</h6>
+         <h6>🟦 **Object-Oriented Programming (OOP):** Designed reusable classes, constructors, and encapsulated methods for structured problem-solving</h6>
+         <h6>🟫  **Interactive Graphics (`turtle`):** Created visual animations, geometric patterns, and event-driven mini-games using `turtle` module</h6>
+         <h6>°❀⋆.ೃ࿔*:･ Repos: ↩️</h6>
+         <ul>
+           <li><a href="https://github.com/VimalaMoger/game-hangman-python" target="_blank">game-hangman-python</a></li>
+           <li><a href="https://github.com/VimalaMoger/coffee_machine" target="_blank">coffee_machine</a></li>
+           <li><a href="https://github.com/VimalaMoger/python-apps" target="_blank">python-apps</a></li>
+           <li><a href="https://github.com/VimalaMoger/quiz-test" target="_blank">quiz-test</a></li>
+           <li><a href="https://github.com/VimalaMoger/turtle-animation-graphics" target="">turtle-animation-graphics</a></li>
+         </ul>
+   </details>
+    
   <br>  
  <h4>🎨 Frontend — Angular, React, TypeScript & JavaScript</h4>
+   <details>
+    <summary>HTML, CSS, JS</summary>
+    <h6>🚀 Repo: foodarApp</h6>
+    <ul>
+      <li>
+            <a href="https://github.com/VimalaMoger/fooder-app" target="_blank">Foodar App</a>
+      </li>   
+    </ul>
+    <h6>App is running:</h6>
+     <ul>
+      <li><a href="https://sweet-torte-0bf6bc.netlify.app" target="_blank">Visit foodarApp</a></li>
+     </ul>
+  </details>
   <details>
-     <summary>Click to expand</summary>
+     <summary>Angular - JS/TS</summary>
+       <h6>🟩 Single Page application with angular routing</h6>
+       <h6>🟫 HTTP requests via Promises, and Observables</h6> 
+       <h6>⬜ Local data set up or via backend API service</h6>
+       <h6>:star: Repos: ↩️ </h6>
+         <ul>   
+           <li>
+             <a href="https://github.com/VimalaMoger/tourOfHeroes-Angular" target="_blank">tourOfHeroes-Angular</a>
+           </li>
+           <li>
+             <a href="https://github.com/VimalaMoger/tourOfHeroes_Angular_Http" target="_blank">tourOfHeroes-Angular_Http</a>
+           </li>
+           <li>
+             <a href="https://github.com/VimalaMoger/iTunes_search_app" target="_blank">iTunes_search_app</a>
+           </li> 
+         </ul>
+   </details>
+  <details>
+     <summary>jQuery, JavaScript, React</summary>
       <h6>🔥 Repo: </h6>
       <ul>
         <li> 
@@ -180,67 +239,16 @@ Outside of coding and open-source contributions, I read and explore new creative
           <a href="https://sage-mousse-a7b3f7.netlify.app/" target="_blank">Visit E-com Store app</a>
         </li>
      </ul>
-  </details>  
-  <br>          
-  <details>
-     <summary>Click to expand</summary>
-       <h6>🟩 Single Page application with angular routing</h6>
-       <h6>🟫 HTTP requests via Promises, and Observables</h6> 
-       <h6>⬜ Local data set up or via backend API service</h6>
-       <h6>:star: Repos: ↩️ </h6>
-         <ul>   
-           <li>
-             <a href="https://github.com/VimalaMoger/tourOfHeroes-Angular" target="_blank">tourOfHeroes-Angular</a>
-           </li>
-           <li>
-             <a href="https://github.com/VimalaMoger/tourOfHeroes_Angular_Http" target="_blank">tourOfHeroes-Angular_Http</a>
-           </li>
-           <li>
-             <a href="https://github.com/VimalaMoger/iTunes_search_app" target="_blank">iTunes_search_app</a>
-           </li> 
-         </ul>
-   </details>
-   <br>
-   <details>
-     <summary>Click to expand</summary>
-       <h6>🟪 API component Test: Jasmine, built-in utilities ⚡⚡</h6>
-       <h6>🟦 Jasmine BDD, Template-Driven forms</h6>
-       <h6>🟢 Angular built-in utilities like TestBed, ComponentFixture, HTTP, Mocking Services</h6>
-       <h6>🟪 Model-driven/Reactive forms: RxJS(Observable), HTTP requests, Angular Operators</h6>
-       <h6>:star: Repos: ↩️ </h6>
-         <ul>
-           <li>
-             <a href="https://github.com/VimalaMoger/angular-forms-RxJS" target="_blank">angular-forms-RxJS</a>
-           </li>
-           <li>
-             <a href="https://github.com/VimalaMoger/unit_test_in_angular" target="_blank">unitTestingInAngular</a>
-           </li>  
-         </ul>
-    </details> 
-    <br>  
-   <details>
-    <summary>Click to expand</summary>
-    <h6>🚀 Repo: foodarApp</h6>
-    <ul>
-      <li>
-            <a href="https://github.com/VimalaMoger/fooder-app" target="_blank">Foodar App</a>
-      </li>   
-    </ul>
-    <h6>App is running:</h6>
-     <ul>
-      <li><a href="https://sweet-torte-0bf6bc.netlify.app" target="_blank">Visit foodarApp</a></li>
-     </ul>
-  </details>
+  </details>           
   
   <br>  
  <h4>🚀 Full-Stack Applications (MEAN & Java/Spring Boot)</h4>
   <details>
-  <summary>Click to expand</summary>
-     <h6>:star: Spring boot, React, Vite, Axios</h6>
+  <summary>Spring boot, React, Vite, Axios</summary>
      <ul>
        <!--
        <li>
-         <a href="https://lighthearted-stroopwafel-c66603.netlify.app" target="_blank">Visit my app</a>
+         <a href="https://lighthearted-stroopwafel-c66603.netlify.app" target="_blank">Live app</a>
        </li>
        -->
      </ul>
@@ -251,7 +259,9 @@ Outside of coding and open-source contributions, I read and explore new creative
            <a href="https://github.com/VimalaMoger/vite-react-axios" target="_blank">vite-react-axios</a>
          </li>
        </ul>
-      <h6>:star: MongoDB, Express.js, Angular, Node.js</h6>
+  </details>
+  <details>
+    <summary>MongoDB, Express.js, Angular, Node.js</summary>
       <h6>🟧 Node.js and Express server for API requests</h6>
       <h6>🟪 Angular framework to call backend endpoints and handle async responses</h6>
       <h6>:star: Repo: </h6>
