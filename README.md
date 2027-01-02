@@ -1,18 +1,21 @@
-<div align="center">  
+<div align="center"> 
+  <h1>Hi there, I'm Vimala<div class="hi"></div></h1>
   <div>
    <a href="https://github.com/VimalaMoger/VimalaMoger/blob/main/welcome.svg">
         <img src="welcome.svg" style="width: 50%;" alt="Click to see the source">
       </a>   
   </div>
 </div>
+
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&repeat=false&color=9F905E&center=true&width=1000&lines=Welcome+to+my+GitHub+profile!;)](https://git.io/typing-svg)
+
+
 <p align="center">
   <a href="https://www.linkedin.com/in/vimala-moger-73b291302">
     <img src="https://img.shields.io/badge/-My%20LinkedIn%20Page-green?style=flat" alt="My LinkedIn profile page" />
   </a>
 </p>
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&repeat=false&color=9F905E&center=true&width=1000&lines=Welcome+to+my+GitHub+profile!;)](https://git.io/typing-svg)
 
 👤 About me!
 
